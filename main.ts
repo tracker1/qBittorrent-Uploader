@@ -3,7 +3,7 @@
 import os from "node:os";
 import * as fs from "jsr:@std/fs";
 import * as path from "jsr:@std/path";
-import { QBittorrent } from "npm:@ctrl/qbittorrent";
+import { QBittorrent } from "npm:@ctrl/qbittorrent@^10.1.1";
 
 const options = {
   baseUrl: Deno.env.get("QB_URL"),
